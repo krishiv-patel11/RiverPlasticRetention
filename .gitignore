@@ -1,0 +1,53 @@
+# Python environments
+.venv/
+.venv_old/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Confidential information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+private/
+documentation/approvals/
+
+# Large research datasets and generated outputs
+data/raw/
+data/processed/
+data/external/
+results/
+local_outputs/
+
+# OpenFOAM generated files
+CFD/verification-*/
+CFD/**/processor*/
+CFD/**/postProcessing/
+CFD/**/VTK/
+CFD/**/dynamicCode/
+*.vtk
+*.vtu
+*.vtp
+*.vti
+*.pvtu
+
+# Large media and archives
+*.mp4
+*.mov
+*.zip
+*.dmg
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
