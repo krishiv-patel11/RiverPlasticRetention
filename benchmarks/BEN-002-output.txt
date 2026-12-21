@@ -1,0 +1,35 @@
+BEN-002: Python parallel benchmark
+Platform: macOS-26.4-arm64-arm-64bit
+CPU cores: 8
+NumPy: 2.5.5
+Tasks per run: 128
+Array size: 100000
+Repetitions: 3
+Workers=1, Trial=1, Time=1.0526s, Consistent=True
+Workers=1, Trial=2, Time=1.0037s, Consistent=True
+Workers=1, Trial=3, Time=1.0083s, Consistent=True
+Median=1.0083s | Speedup=1.00x | Efficiency=100.0%
+------------------------------------------------------------
+Workers=2, Trial=1, Time=0.7860s, Consistent=True
+Workers=2, Trial=2, Time=0.6809s, Consistent=True
+Workers=2, Trial=3, Time=0.6567s, Consistent=True
+Median=0.6809s | Speedup=1.48x | Efficiency=74.0%
+------------------------------------------------------------
+Workers=4, Trial=1, Time=0.4024s, Consistent=True
+Workers=4, Trial=2, Time=0.4435s, Consistent=True
+Workers=4, Trial=3, Time=0.4073s, Consistent=True
+Median=0.4073s | Speedup=2.48x | Efficiency=61.9%
+------------------------------------------------------------
+Workers=6, Trial=1, Time=0.4221s, Consistent=True
+Workers=6, Trial=2, Time=0.4121s, Consistent=True
+Workers=6, Trial=3, Time=0.3832s, Consistent=True
+Median=0.4121s | Speedup=2.45x | Efficiency=40.8%
+------------------------------------------------------------
+Workers=8, Trial=1, Time=0.4338s, Consistent=True
+Workers=8, Trial=2, Time=0.3744s, Consistent=True
+Workers=8, Trial=3, Time=0.4039s, Consistent=True
+Median=0.4039s | Speedup=2.50x | Efficiency=31.2%
+------------------------------------------------------------
+BEST WORKER COUNT: 8
+BEST SPEEDUP: 2.497
+Results saved: /Users/krishivpatel/Documents/RiverPlasticRetention/benchmarks/BEN-002-results.csv
