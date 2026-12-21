@@ -1,0 +1,48 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.4, pytest-9.2.0, pluggy-1.7.0 -- /Users/krishivpatel/Documents/RiverPlasticRetention/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/krishivpatel/Documents/RiverPlasticRetention
+plugins: platformdirs-4.16.0, anyio-4.16.0
+collecting ... collected 39 items
+
+tests/test_hydraulics.py::test_flow_conversion PASSED                    [  2%]
+tests/test_hydraulics.py::test_reverse_flow_conversion PASSED            [  5%]
+tests/test_hydraulics.py::test_area PASSED                               [  7%]
+tests/test_hydraulics.py::test_wetted_perimeter PASSED                   [ 10%]
+tests/test_hydraulics.py::test_hydraulic_radius PASSED                   [ 12%]
+tests/test_hydraulics.py::test_hydraulic_diameter PASSED                 [ 15%]
+tests/test_hydraulics.py::test_mean_velocity PASSED                      [ 17%]
+tests/test_hydraulics.py::test_discharge PASSED                          [ 20%]
+tests/test_hydraulics.py::test_continuity_round_trip PASSED              [ 23%]
+tests/test_hydraulics.py::test_reynolds_number PASSED                    [ 25%]
+tests/test_hydraulics.py::test_froude_number PASSED                      [ 28%]
+tests/test_hydraulics.py::test_critical_depth PASSED                     [ 30%]
+tests/test_hydraulics.py::test_specific_energy PASSED                    [ 33%]
+tests/test_hydraulics.py::test_zero_flow PASSED                          [ 35%]
+tests/test_hydraulics.py::test_invalid_depth[0] PASSED                   [ 38%]
+tests/test_hydraulics.py::test_invalid_depth[-1] PASSED                  [ 41%]
+tests/test_hydraulics.py::test_invalid_depth[nan] PASSED                 [ 43%]
+tests/test_hydraulics.py::test_negative_discharge PASSED                 [ 46%]
+tests/test_particle_physics.py::test_sphere_volume PASSED                [ 48%]
+tests/test_particle_physics.py::test_projected_area PASSED               [ 51%]
+tests/test_particle_physics.py::test_volume_scaling PASSED               [ 53%]
+tests/test_particle_physics.py::test_area_scaling PASSED                 [ 56%]
+tests/test_particle_physics.py::test_particle_mass PASSED                [ 58%]
+tests/test_particle_physics.py::test_particle_weight PASSED              [ 61%]
+tests/test_particle_physics.py::test_buoyancy PASSED                     [ 64%]
+tests/test_particle_physics.py::test_drag PASSED                         [ 66%]
+tests/test_particle_physics.py::test_drag_velocity_scaling PASSED        [ 69%]
+tests/test_particle_physics.py::test_zero_drag PASSED                    [ 71%]
+tests/test_particle_physics.py::test_neutral_buoyancy PASSED             [ 74%]
+tests/test_particle_physics.py::test_positive_buoyancy PASSED            [ 76%]
+tests/test_particle_physics.py::test_negative_buoyancy PASSED            [ 79%]
+tests/test_particle_physics.py::test_submerged_fraction PASSED           [ 82%]
+tests/test_particle_physics.py::test_particle_reynolds PASSED            [ 84%]
+tests/test_particle_physics.py::test_terminal_rise_force_balance PASSED  [ 87%]
+tests/test_particle_physics.py::test_neutral_rise_velocity PASSED        [ 89%]
+tests/test_particle_physics.py::test_sinking_particle_rejected PASSED    [ 92%]
+tests/test_particle_physics.py::test_invalid_floating_equilibrium PASSED [ 94%]
+tests/test_particle_physics.py::test_invalid_diameter PASSED             [ 97%]
+tests/test_particle_physics.py::test_invalid_drag_coefficient PASSED     [100%]
+
+============================== 39 passed in 0.05s ==============================
